@@ -4,10 +4,10 @@
    :class: intross
 ```
 
-# 淡海ロゲ2026 in 水口
+# 淡海ロゲイニング2026 in 水口
 
-<span style="color: red;">TODO:ここにPR文を書く</span>
-
+今年もやります 淡海ロゲ！
+今年は東海道50番目の宿場町である水口を中心に開催します。
 
 開催予定日
     : 2027年2月14日（日）
@@ -29,9 +29,6 @@
 :caption: 目次
 
 overview.md
-program.md
-result.md
-../rogaining_report/index.md
 ```
 
 ```{admonition} 注意事項

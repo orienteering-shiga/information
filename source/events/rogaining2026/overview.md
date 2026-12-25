@@ -73,18 +73,15 @@
   * 15:30
 ```
 
-
-
 (section_entry)=
 ## 参加費とエントリー
-
 
 ```{admonition} お申込み先
 
 以下のいずれかからお申込みください。
 
-* [Japn-O-entrY](https://japan-o-entry.com/event/view/2280)
-* [Sports Entry](https://www.sportsentry.ne.jp/event/t/103254)
+* [Japn-O-entrY]()
+* [Sports Entry](https://www.sportsentry.ne.jp/event/t/108296)
 
 お申込み期限
     : 2027年1月31日（日）
