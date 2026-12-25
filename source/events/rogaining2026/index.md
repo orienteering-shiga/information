@@ -1,5 +1,5 @@
 ```{image} ./Photo_main.jpg
-   :scale: 80 %
+   :scale: 50 %
    :align: center
    :class: intross
 ```
