@@ -1,5 +1,5 @@
 ```{image} ./Photo_main.jpg
-   :scale: 15 %
+   :scale: 80 %
    :align: center
    :class: intross
 ```
@@ -8,6 +8,12 @@
 
 今年もやります 淡海ロゲ！
 今年は東海道50番目の宿場町である水口を中心に開催します。
+
+```{image} ./Photo2.jpg
+   :scale: 20 %
+   :align: right
+   :class: intross
+```
 
 開催予定日
     : 2027年2月14日（日）

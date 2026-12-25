@@ -80,7 +80,7 @@
 
 以下のいずれかからお申込みください。
 
-* [Japn-O-entrY]()
+* [Japn-O-entrY](https://japan-o-entry.com/event/view/2733)
 * [Sports Entry](https://www.sportsentry.ne.jp/event/t/108296)
 
 お申込み期限
