@@ -10,8 +10,8 @@
 今年は東海道50番目の宿場町である水口を中心に開催します。
 
 ```{image} ./Photo2.jpeg
-   :scale: 20 %
-   :align: right
+   :scale: 10 %
+   :align: center
    :class: intross
 ```
 
